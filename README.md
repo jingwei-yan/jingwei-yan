@@ -13,7 +13,7 @@ English | [简体中文](./README.zh-CN.md)
 ### Experience
 
 - **ByteDance · TikTok** — Generative AI for ad creatives
-- **ByteDance · Lark Base** — LLMs and spreadsheet agents
+- **ByteDance · Lark Base** — LLM Post-training & AI Agents
 
 ### Beyond Work
 
