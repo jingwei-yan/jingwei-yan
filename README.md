@@ -9,7 +9,7 @@
 - **AI Agents** — Planning, memory, and tool use.
 
  
-### Experience
+### Internships
 
 - **ByteDance · TikTok** — Generative AI for ad creatives
 - **ByteDance · Lark Base** — LLM Post-training & AI Agents
