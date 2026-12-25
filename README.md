@@ -2,8 +2,6 @@
 
 *Always curious. Still exploring.*
 
-English | [简体中文](./README.zh-CN.md)
-
 ### Technical Focus
 
 - **LLM Post-training & Reinforcement Learning** — Reasoning and alignment.
