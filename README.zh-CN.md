@@ -12,12 +12,12 @@
 
 ### 实习经历
 
-- **ByteDance · TikTok** — 广告创意生成
-- **ByteDance · 飞书多维表格** — 大模型与表格智能体
-
+- **ByteDance · TikTok** — 商业化广告创意视频生成
+- **ByteDance · 飞书多维表格** — 大模型后训练与智能体规划
+  
 ### 工作之外
 
-- 🛠️ 我喜欢为自己反复遇到的问题做工具。设计时，我尤其关心哪些步骤可以交给 AI，哪些决定应该留给人。
+- 🛠️ 出于兴趣做一些独立开发，偶尔参加 Hackathon。
 - ✍️ 记录数学基础、算法原理、前沿论文与工程实践。
 
 [个人博客](https://jingwei-yan.github.io/) | [邮箱](mailto:jingweiyan813@gmail.com)
