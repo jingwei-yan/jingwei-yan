@@ -20,5 +20,5 @@
 - 🛠️ 出于兴趣做一些独立开发，偶尔参加 Hackathon。
 - ✍️ 记录数学基础、算法原理、前沿论文与工程实践。
 
-[个人博客](https://jingwei-yan.github.io/) |[LinkedIn](https://www.linkedin.com/in/jingweiyan/)| [邮箱](mailto:jingweiyan813@gmail.com)
+[个人博客](https://jingwei-yan.github.io/) | [LinkedIn](https://www.linkedin.com/in/jingweiyan/) | [邮箱](mailto:jingweiyan813@gmail.com)
 
