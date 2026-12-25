@@ -21,4 +21,4 @@ English | [简体中文](./README.zh-CN.md)
 - 🛠️ Building things for fun, exploring new ideas and joining hackathons.
 - ✍️ Writing about mathematics, algorithms, research papers and engineering practice.
 
-[Blog](https://jingwei-yan.github.io/) | [Email](mailto:jingweiyan813@gmail.com)
+[Blog](https://jingwei-yan.github.io/) · [LinkedIn](https://www.linkedin.com/in/jingweiyan/) · [Email](mailto:jingweiyan813@gmail.com)
