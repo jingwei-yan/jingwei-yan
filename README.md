@@ -1,5 +1,7 @@
 ## Hi, I'm Jingwei Yan 👋
 
+Algorithm Engineer · LLM Post-training
+
 *Always curious. Still exploring.*
 
 ### Technical Focus
