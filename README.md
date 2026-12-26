@@ -1,6 +1,6 @@
 ## Hi, I'm Jingwei Yan 👋
 
-**Algorithm Engineer** · LLM Post-training
+**Algorithm Engineer** · Post-training
 
 *Always curious. Still exploring.*
 
@@ -13,8 +13,10 @@
  
 ### Internships
 
-- **ByteDance · TikTok** — Generative AI for ad creatives
-- **ByteDance · Lark Base** — LLM Post-training & AI Agents
+- **ByteDance · TikTok** — Algorithm Engineer Intern
+Video Generation Model Post-training for Ad Creatives
+- **ByteDance · Lark Base** — Algorithm Engineer Intern
+- LLM Post-training & AI Agents
 
 ### Beyond Work
 
