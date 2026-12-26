@@ -13,9 +13,9 @@
  
 ### Internships
 
-- **ByteDance · TikTok** — Algorithm Engineer Intern
+- **ByteDance · TikTok** — Algorithm Engineer Intern · 
 Video Generation Model Post-training for Ad Creatives
-- **ByteDance · Lark Base** — Algorithm Engineer Intern
+- **ByteDance · Lark Base** — Algorithm Engineer Intern · 
 LLM Post-training & AI Agents
 
 ### Beyond Work
